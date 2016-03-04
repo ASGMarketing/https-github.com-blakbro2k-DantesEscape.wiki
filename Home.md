@@ -6,4 +6,6 @@ First I recommend you [download](http://developer.android.com/sdk/index.html) An
 
 There is no sense in reinventing the wheel here so head [here](http://developer.android.com/tools/studio/index.html) if you wish to read up about Android Studio.
 
+## Project VCS
+I set up GitHub to be our version control
 ## Architecture
