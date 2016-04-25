@@ -1,4 +1,4 @@
-# Welcome to the Jerry's Escape wiki!
+# Welcome to the Dante's Escape wiki!
 
 ## Getting Started
 
@@ -13,3 +13,4 @@ https://github.com/ASGMarketing/https-github.com-blakbro2k-DantesEscape.git
 
 
 ## Architecture
+
