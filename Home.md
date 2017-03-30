@@ -11,6 +11,12 @@ I set up GitHub to be our version control
 
 https://github.com/ASGMarketing/https-github.com-blakbro2k-DantesEscape.git
 
-
+## Setting up Android Studio to the Git Repository
+## Navigating the code
+### Open Source Game
+- This is code this game was based off of with heavy changes.
+- Screens
+- Models
+- Bob vs ModelGameObject 
 ## Architecture
 
