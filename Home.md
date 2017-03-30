@@ -12,6 +12,21 @@ I set up GitHub to be our version control
 https://github.com/ASGMarketing/https-github.com-blakbro2k-DantesEscape.git
 
 ## Setting up Android Studio to the Git Repository
+How to set up the version control from GitHub
+
+### Android Studio
+- First start up AS.
+- Navigate to the Home screen. (Close current project if you have one open).
+- Click 'Check out project from Version Control'.
+- Choose GitHub.
+- Enter your login credentials.
+-- If you are asked to set up a master, do so.
+- Click clone.
+- AS will ask you to open the project, click yes.
+- It will ask for the Gradle set up, you may use the defaults.
+
+### Eclipse
+- comming soon
 ## Navigating the code
 ### Open Source Game
 - This is code this game was based off of with heavy changes.
