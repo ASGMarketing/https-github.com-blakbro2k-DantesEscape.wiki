@@ -20,7 +20,7 @@ How to set up the version control from GitHub
 - Click 'Check out project from Version Control'.
 - Choose GitHub.
 - Enter your login credentials.
--- If you are asked to set up a master, do so.
+- If you are asked to set up a master, do so.
 - Click clone.
 - AS will ask you to open the project, click yes.
 - It will ask for the Gradle set up, you may use the defaults.
