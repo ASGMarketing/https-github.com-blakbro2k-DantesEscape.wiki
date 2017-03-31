@@ -1,5 +1,7 @@
 # Welcome to the Dante's Escape wiki!
 
+***
+
 ## Getting Started
 
 First I recommend you [download](http://developer.android.com/sdk/index.html) Android Studio as your IDE.  It is based off of IntelliJ which is probably and unarguably one of the best IDE's around.  In this wiki I will mention the steps to get started in working on any pull code requests for design.  Ready to rock? Lets go!
@@ -27,6 +29,18 @@ How to set up the version control from GitHub
 
 ### Eclipse
 - comming soon
+
+## Running Builds
+### Setting up the build configurations
+You can run the desktop version of the core easily thanks to the LibGDX framework.
+Lets configure that first.
+
+1. Run Desktop
+- Click on Run and select 'Edit Configurations'
+- Click on the green '+' to add a configuration type, then select Application
+- Name the application as 'Desktop'
+- Select 'net.asg.dante.desktop.DesktopLauncher' as the Main class.  (you can use the GUI by clicking on the ellipses)
+
 ## Navigating the code
 ### Open Source Game
 - This is code this game was based off of with heavy changes.
