@@ -26,7 +26,7 @@ How to set up the version control from GitHub
 - It will ask for the Gradle set up, you may use the defaults.
 
 ### Eclipse
-- comming soon
+- coming soon
 
 ## Setting up Build Configurations
 There are several quick configurations you must set up to properly run the game on Android studio.
