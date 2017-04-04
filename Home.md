@@ -1,10 +1,21 @@
 # Welcome to the Dante's Escape wiki!
 
+***
+
 ## Getting Started
 
 First I recommend you [download](http://developer.android.com/sdk/index.html) Android Studio as your IDE.  It is based off of IntelliJ which is probably and unarguably one of the best IDE's around.  In this wiki I will mention the steps to get started in working on any pull code requests for design.  Ready to rock? Lets go!
 
 There is no sense in reinventing the wheel here so head [here](http://developer.android.com/tools/studio/index.html) if you wish to read up about Android Studio.
+
+## Introduction to LibGDX
+
+What is libGDX?
+
+It is like XNA game studios for Android developers. It integrates easily into Android Studio, is cross-platform, and is super-fast. For a full detailed list, visit their feature page (http://libgdx.badlogicgames.com/features.html)
+
+-Downloading libGDX
+-Setting up libGDX
 
 ## Project VCS
 I set up GitHub to be our version control
@@ -20,19 +31,24 @@ How to set up the version control from GitHub
 - Click 'Check out project from Version Control'.
 - Choose GitHub.
 - Enter your login credentials.
-- If you are asked to set up a master, do so.
+-- If you are asked to set up a master, do so.
 - Click clone.
 - AS will ask you to open the project, click yes.
 - It will ask for the Gradle set up, you may use the defaults.
 
 ### Eclipse
-- coming soon
+- comming soon
 
-## Setting up Build Configurations
-There are several quick configurations you must set up to properly run the game on Android studio.
-The frame work used is LibGDX (More on this in the Navigating the code section) as such, it has everything
-you need to run on your desktop already pre-packaged.
+## Running Builds
+### Setting up the build configurations
+You can run the desktop version of the core easily thanks to the LibGDX framework.
+Lets configure that first.
 
+1. Run Desktop
+- Click on Run and select 'Edit Configurations'
+- Click on the green '+' to add a configuration type, then select Application
+- Name the application as 'Desktop'
+- Select 'net.asg.dante.desktop.DesktopLauncher' as the Main class.  (you can use the GUI by clicking on the ellipses)
 
 ## Navigating the code
 ### Open Source Game
