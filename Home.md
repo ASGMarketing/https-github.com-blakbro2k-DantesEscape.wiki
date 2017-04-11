@@ -20,7 +20,7 @@ Click on the 'Download Setup App' button.<br/>
 Once downloaded, run the jar.
 
 -Setting up libGDX
-
+![libGDX Project Setup](http://imgur.com/a/UE0Gn)
 
 ## Project VCS
 I set up GitHub to be our version control
