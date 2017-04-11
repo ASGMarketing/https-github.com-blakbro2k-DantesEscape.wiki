@@ -21,6 +21,7 @@ Once downloaded, run the jar.
 
 -Setting up libGDX
 
+
 ## Project VCS
 I set up GitHub to be our version control
 
