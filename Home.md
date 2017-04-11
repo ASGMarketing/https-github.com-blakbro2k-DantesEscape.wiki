@@ -19,8 +19,10 @@ http://libgdx.badlogicgames.com/download.html <br/>
 Click on the 'Download Setup App' button.<br/>
 Once downloaded, run the jar.
 
--Setting up libGDX
-![libGDX Project Setup](http://imgur.com/a/UE0Gn)
+-Setting up libGDX<br/>
+![libGDX Project Setup](http://giftraining.com/images/libGDX-setup.png)<br/>
+
+You can enter the values above.  This will download all of the dependent libGDX files so that when we check out the current branch from GitHub, we should hopefully limit the issues we run into.
 
 ## Project VCS
 I set up GitHub to be our version control
