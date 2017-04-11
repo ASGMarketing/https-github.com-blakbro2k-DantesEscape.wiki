@@ -14,7 +14,11 @@ What is libGDX?
 
 It is like XNA game studios for Android developers. It integrates easily into Android Studio, is cross-platform, and is super-fast. For a full detailed list, visit their feature page (http://libgdx.badlogicgames.com/features.html)
 
--Downloading libGDX
+-Download libGDX by clicking on the link below.<br/>
+http://libgdx.badlogicgames.com/download.html <br/>
+Click on the 'Download Setup App' button.<br/>
+Once downloaded, run the jar.
+
 -Setting up libGDX
 
 ## Project VCS
